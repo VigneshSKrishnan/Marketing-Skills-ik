@@ -5,6 +5,7 @@ Claude Code skills for the ImageKit marketing team. This repo is also a Claude C
 | Skill | What it does |
 |---|---|
 | [blog-final-check](blog-final-check/README.md) | Checks one ImageKit blog post against the refresh checklist before it is published and gives the writer a report. Report only; never edits the post. |
+| [dam-interlinking](dam-interlinking/README.md) | Audits the links in one blog post and suggests the top 5 internal links to the 109 DAM posts, with the right anchor for each. Applies only the changes the writer approves. |
 
 Install all of them from Claude Code:
 
