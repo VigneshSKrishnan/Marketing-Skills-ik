@@ -22,7 +22,8 @@ Read `writing-rules.md` and the mode file before you write the plan, and again b
 ## Rules (always)
 
 - **Nothing goes into the blog repo.** Never edit files under `src/content/blog/`, and never commit, push, open a PR or publish, unless the editor explicitly asks in this conversation. The draft is a separate `.md` file (see Step 5).
-- **No assumptions.** Every claim, number, feature and price needs a source you have read in this session. If you can't verify something, flag it and ask; don't guess, and don't fill the gap with a plausible-sounding figure.
+- **No assumptions, anywhere.** Every claim, number, feature and price in the draft, and every finding in the research and plan (what a competitor covers, what the SERP rewards, what a page says), needs a source you have read in full in this session. Titles, snippets and memory are not sources. If you can't verify something, say so and ask; don't guess, and don't fill the gap with a plausible-sounding answer.
+- **The SERP is read, not skimmed.** The top 10 comes from Ahrefs for today and at least two earlier dates in the last 3 months, and every organic page that appeared in it is read in full before the plan (see `references/research.md` §4).
 - **Approval gates.** Research → plan → outline → draft. Don't start a stage until the editor approves the previous one. If the editor says "just plan" or "suggestions only", don't write or edit anything.
 - **One question at a time.** When something needs clarifying, ask one question, wait, then ask the next. When a choice is needed, give one or two options with your recommendation, not a menu.
 - **Push back with evidence.** If an editor request would hurt the post (rankings, accuracy, readability), say so once, with the data, and propose an alternative. Then accept the editor's decision and don't re-argue it.
@@ -47,11 +48,11 @@ Follow `references/research.md`. In short:
 1. Read the existing post in full (for a refresh).
 2. Search Console history for the page: clicks, impressions, position and queries over time, and the sections that earn impressions.
 3. Keyword data from Ahrefs: volume, difficulty, variants, and intent.
-4. The live SERP for the keyword: top 10 formats and topics, People Also Ask, and the AI Overview and AI citations.
+4. The SERP: the top 10 from Ahrefs for today and at least two earlier dates in the last 3 months; **every organic page that appeared, read in full**; People Also Ask; the AI Overview and AI citations.
 5. Cannibalisation: other ImageKit posts that target or rank for the same queries.
 6. ImageKit facts the post will need, from ImageKit docs and the positioning file.
 
-Present the research as data, not conclusions: tables of queries and numbers, then a short list of what the data implies. If a tool isn't available, say which data is missing and ask whether to continue without it.
+Present the research as data, not conclusions: tables of queries and numbers, then a short list of what the data implies. If a tool isn't available, say which data is missing and ask whether to continue without it. Don't present the plan until every page in the SERP set has been read; if some couldn't be read, list them and ask.
 
 ## Step 3: Plan (approval gate)
 
