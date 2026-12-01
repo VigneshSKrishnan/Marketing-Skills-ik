@@ -1,0 +1,5 @@
+{
+  "name": "blog-writer",
+  "description": "Researches, plans and writes or refreshes one ImageKit blog post as an SEO and GEO-ready Markdown draft, with approval gates. Never commits or publishes.",
+  "author": { "name": "ImageKit Marketing" }
+}
