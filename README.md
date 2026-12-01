@@ -4,6 +4,7 @@ Claude Code skills for the ImageKit marketing team. This repo is also a Claude C
 
 | Skill | What it does |
 |---|---|
+| [blog-writer](blog-writer/README.md) | Researches, plans and writes or refreshes one ImageKit blog post as a Markdown draft, with approval gates for the plan and outline. Never commits or publishes. Needs blog-final-check. |
 | [blog-final-check](blog-final-check/README.md) | Checks one ImageKit blog post against the refresh checklist before it is published and gives the writer a report. Report only; never edits the post. |
 
 Install all of them from Claude Code:
