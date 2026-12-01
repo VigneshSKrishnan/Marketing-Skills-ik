@@ -1,0 +1,54 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<!-- LAYOUT: Person + concept cards. A cut-out person (thinking, deciding) in the centre,
+     4-6 cards around them carrying the options, costs or questions from the text.
+     Reference: DAM pricing.png, DAM comparison.png (style-guide.md).
+     Edit: the person photo (transparent PNG from e-bgremove), card content, small floating icons.
+     Cards may hold a value ("$0.15 /GB/month") or just a title; keep them short. -->
+<link rel="stylesheet" href="https://skill.local/templates/base.css">
+<style>
+  .person { position: absolute; left: 50%; bottom: 0; height: 820px; transform: translateX(-50%); z-index: 2; }
+  .opt { min-width: 340px; padding-right: 36px; }
+  .opt .row { align-items: center; }
+  .opt .value { font-size: 34px; color: var(--azure); margin-top: 4px; }
+  .mini { position: absolute; width: 72px; height: 72px; border-radius: 20px; background: #fff; box-shadow: var(--shadow-soft); display: grid; place-items: center; color: var(--azure); z-index: 3; }
+  .mini svg { width: 34px; height: 34px; }
+</style>
+</head><body>
+<div class="canvas bg-wash">
+  <div class="blob" style="left:520px;top:120px;width:560px;height:560px"></div>
+  <div class="dotgrid" style="left:1180px;top:40px"></div>
+  <div class="dotgrid" style="left:300px;top:790px"></div>
+  <img class="person" src="photos/person.png">
+
+  <div class="card opt" style="left:110px;top:110px">
+    <div class="row"><div class="tile lg"><i data-icon="database"></i></div>
+      <div><h3>Storage</h3><div class="value">$0.15 <small>/GB/month</small></div></div></div>
+  </div>
+  <div class="card opt" style="left:60px;top:380px">
+    <div class="row"><div class="tile lg"><i data-icon="users"></i></div>
+      <div><h3>Users</h3><div class="value">$12 <small>/user/month</small></div></div></div>
+  </div>
+  <div class="card opt" style="left:110px;top:650px">
+    <div class="row"><div class="tile lg green"><i data-icon="cloud-upload"></i></div>
+      <div><h3>Migration</h3><div class="value">$1,500</div><p>One-time setup</p></div></div>
+  </div>
+  <div class="card opt" style="left:1150px;top:110px">
+    <div class="row"><div class="tile lg soft"><i data-icon="cloud"></i></div>
+      <div><h3>Deployment</h3><p>Cloud or self-hosted</p></div></div>
+  </div>
+  <div class="card opt" style="left:1200px;top:380px">
+    <div class="row"><div class="tile lg lavender"><i data-icon="puzzle"></i></div>
+      <div><h3>Integrations</h3><div class="value">$200 <small>/month</small></div></div></div>
+  </div>
+  <div class="card opt" style="left:1150px;top:650px">
+    <div class="row"><div class="tile lg"><i data-icon="headset"></i></div>
+      <div><h3>Support</h3><div class="value">$300 <small>/month</small></div></div></div>
+  </div>
+
+  <div class="mini" style="left:470px;top:60px"><i data-icon="file-text"></i></div>
+  <div class="mini" style="left:1060px;top:780px"><i data-icon="badge-dollar-sign"></i></div>
+</div>
+<script src="https://skill.local/templates/vendor/lucide-icons.js"></script>
+<script src="https://skill.local/templates/helpers.js"></script>
+</body></html>

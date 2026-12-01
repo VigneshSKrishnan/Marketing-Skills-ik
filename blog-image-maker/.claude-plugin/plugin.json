@@ -1,0 +1,5 @@
+{
+  "name": "blog-image-maker",
+  "description": "Creates on-brand in-article images for one ImageKit blog post: proposes concepts, builds approved images in the ImageKit house style, uploads them to the media library tagged 'Blog image' and inserts them into the post.",
+  "author": { "name": "ImageKit Marketing" }
+}

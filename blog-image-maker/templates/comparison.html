@@ -1,0 +1,46 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<!-- LAYOUT: Comparison. Two browser windows side by side (before/after, manual/automated,
+     option A/option B), each with the same product photo and 2-3 short facts underneath.
+     A round "vs" or arrow badge sits between them.
+     Edit: headers, badges (red = problem/before, green = good/after; or blue/lavender for neutral
+     A/B), facts, photos (same product in both, or the result of a transformation on the right).
+     For a real ImageKit transformation, use the transformed URL as the right photo. -->
+<link rel="stylesheet" href="https://skill.local/templates/base.css">
+<style>
+  .side { position: absolute; top: 60px; width: 680px; height: 780px; }
+  .side .head { position: absolute; top: 28px; left: 0; right: 0; text-align: center; }
+  .side .head h3 { font-weight: 600; font-size: 34px; margin-top: 6px; }
+  .side .photo-frame { left: 40px; right: 40px; top: 150px; height: 400px; background: var(--offwhite); }
+  .side .photo-frame img { object-fit: cover; }
+  .facts { position: absolute; left: 40px; right: 40px; top: 580px; display: flex; flex-direction: column; gap: 14px; }
+  .fact { display: flex; align-items: center; gap: 16px; font-size: 26px; padding: 14px 20px; border-radius: 14px; background: var(--offwhite); }
+  .fact svg { width: 30px; height: 30px; flex: none; }
+  .fact.bad svg { color: var(--crimson); } .fact.good svg { color: var(--shamrock-dark); } .fact.neutral svg { color: var(--azure); }
+  .fact b { margin-left: auto; font-weight: 600; }
+  .vs { position: absolute; left: 800px; top: 450px; width: 96px; height: 96px; margin: -48px 0 0 -48px; border-radius: 50%; background: var(--azure); color: #fff; display: grid; place-items: center; font-weight: 700; font-size: 30px; box-shadow: var(--shadow); z-index: 4; }
+  .vs svg { width: 44px; height: 44px; }
+</style>
+</head><body>
+<div class="canvas bg-blue">
+  <div class="window side" style="left:40px">
+    <div class="head"><span class="badge red"><i data-icon="circle-x"></i>Before</span><h3>Original JPEG</h3></div>
+    <div class="photo-frame"><img src="photos/p1.jpg"></div>
+    <div class="facts">
+      <div class="fact bad"><i data-icon="file"></i>File size<b>2.8 MB</b></div>
+      <div class="fact bad"><i data-icon="clock"></i>Load time on 4G<b>3.1 s</b></div>
+    </div>
+  </div>
+  <div class="window side" style="left:880px">
+    <div class="head"><span class="badge green"><i data-icon="circle-check"></i>After</span><h3>Optimized AVIF</h3></div>
+    <div class="photo-frame"><img src="photos/p1.jpg"></div>
+    <div class="facts">
+      <div class="fact good"><i data-icon="file"></i>File size<b>420 KB</b></div>
+      <div class="fact good"><i data-icon="zap"></i>Load time on 4G<b>0.6 s</b></div>
+    </div>
+  </div>
+  <div class="vs"><i data-icon="arrow-right" data-stroke="2.5"></i></div>
+</div>
+<script src="https://skill.local/templates/vendor/lucide-icons.js"></script>
+<script src="https://skill.local/templates/helpers.js"></script>
+</body></html>
