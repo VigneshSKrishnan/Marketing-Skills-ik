@@ -47,23 +47,26 @@ These apply to guides and listicles alike. The mode files add to them.
 ## 3. Structure
 
 1. **Answer first.** The opening must answer the main question the keyword implies and include the exact keyword in the first 100 words. A short lead-in on the wider trend is fine if the answer still lands inside those 100 words. A "The short answer:" line works well for AI Overviews.
-2. **Keep the opening short.** Don't define the topic in the intro if a "What is…" section does it, and don't repeat numbers a later table gives.
-3. **One connected piece.** Each section picks up where the last ended, with a transition line where needed.
-4. **Headings are concrete, descriptive and match their content.** The first line under a heading answers it. No one-word, vague or jargon headings, and no long, wordy ones.
+2. **Hook, don't define.** Never open the post or a section with a definition ("X gives every client…", "X means…", "X covers…"). Open with a concrete situation, a tension or a specific request that shows why the topic matters, then give the answer. Scenarios must be clearly illustrative and carry no invented numbers or claims about the reader.
+   - *Avoid:* "Digital asset management for agencies gives every client a separate, permissioned space inside one library…"
+   - *Prefer:* "A client emails late on a Friday asking for the hero image they approved in spring. It is somewhere in a shared drive, sitting next to three rejected versions…" followed by the answer with the keyword.
+3. **Keep the opening short.** Don't define the topic in the intro if a "What is…" section does it, and don't repeat numbers a later table gives.
+4. **One connected piece.** Each section picks up where the last ended, with a transition line where needed.
+5. **Headings are concrete, descriptive and match their content.** The first line under a heading answers it. No one-word, vague or jargon headings, and no long, wordy ones.
    - *Avoid:* "Hidden costs and total cost of ownership". *Prefer:* "Hidden costs of DAM software beyond the subscription price".
    - *Avoid:* "Final thoughts: test the DAM on your own assets before you buy". *Prefer:* "Final thoughts: try before you buy".
-5. **Explain a concept before any section that relies on it.**
-6. **Numbered lists** for steps, questions, signs, reasons, red flags and capabilities. State the count in the heading ("15 questions to ask in a DAM demo"). Bold title on one line, explanation on the next. Bullets for pros, cons, limits and other scannable items.
-7. **Every list gets an intro sentence or paragraph.** No list starts straight after a heading.
-8. **Lists are substantial:** specific, actionable items, each with a clear explanation. No thin one-liners.
-9. **Prose for explanation.** A table can summarise a section but can't be the whole section. Tables only where they help a decision (cost bands, plan or price comparisons), with only useful columns (no "Vendor A / Vendor B" placeholders), and every cost band has an actual number or range. Don't remove an existing table unless the editor asks.
-10. **No thin sections.** A point of a line or two doesn't get its own heading; fold it into a related section.
-11. **No repetition.** Explain each idea once and refer back briefly. Merge sections that overlap. A key takeaways box, if used, must not repeat the intro.
-12. **Remove sections that add no value,** even if they were in the plan (tell the editor).
-13. **Side topics stay small:** cover them only as far as the searcher needs, then return to the main argument.
-14. **Nothing left hanging:** no bare captions, alt-text lines or context-free one-line paragraphs.
-15. **Callouts** (`>` blockquote) are fine for a line that deserves emphasis. Use them sparingly.
-16. **FAQ** only if the plan said so. Every FAQ is on topic and doesn't repeat a body section.
+6. **Explain a concept before any section that relies on it.**
+7. **Numbered lists** for steps, questions, signs, reasons, red flags and capabilities. State the count in the heading ("15 questions to ask in a DAM demo"). Bold title on one line, explanation on the next. Bullets for pros, cons, limits and other scannable items.
+8. **Every list gets an intro sentence or paragraph.** No list starts straight after a heading.
+9. **Lists are substantial:** specific, actionable items, each with a clear explanation. No thin one-liners.
+10. **Prose for explanation.** A table can summarise a section but can't be the whole section. Tables only where they help a decision (cost bands, plan or price comparisons), with only useful columns (no "Vendor A / Vendor B" placeholders), and every cost band has an actual number or range. Don't remove an existing table unless the editor asks.
+11. **No thin sections.** A point of a line or two doesn't get its own heading; fold it into a related section.
+12. **No repetition.** Explain each idea once and refer back briefly. Merge sections that overlap. A key takeaways box, if used, must not repeat the intro.
+13. **Remove sections that add no value,** even if they were in the plan (tell the editor).
+14. **Side topics stay small:** cover them only as far as the searcher needs, then return to the main argument.
+15. **Nothing left hanging:** no bare captions, alt-text lines or context-free one-line paragraphs.
+16. **Callouts** (`>` blockquote) are fine for a line that deserves emphasis. Use them sparingly.
+17. **FAQ** only if the plan said so. Every FAQ is on topic and doesn't repeat a body section.
 
 ## 4. SEO and GEO
 
