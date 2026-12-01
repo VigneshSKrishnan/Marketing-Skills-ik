@@ -5,6 +5,7 @@ Claude Code skills for the ImageKit marketing team. This repo is also a Claude C
 | Skill | What it does |
 |---|---|
 | [blog-final-check](blog-final-check/README.md) | Checks one ImageKit blog post against the refresh checklist before it is published and gives the writer a report. Report only; never edits the post. |
+| [blog-image-maker](blog-image-maker/README.md) | Creates on-brand in-article images for one ImageKit blog post: proposes concepts, builds approved images, uploads them to the media library tagged "Blog image" and inserts them into the post. |
 
 Install all of them from Claude Code:
 

@@ -1,0 +1,52 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<!-- LAYOUT: Product annotation. A browser window with a product photo on a soft colour panel,
+     2-4 attribute cards linked to points on the product.
+     Reference: Metadata in DAM.png, the Metadata LP image (style-guide.md).
+     Edit: panel colour (.panel background: a light tint), photo, card labels/values/icons,
+     anchor positions (place each dot ON the part of the product the card describes).
+     For AI features: add data-style="ai" to cards, class "ai" to anchors, sparkle icons. -->
+<link rel="stylesheet" href="https://skill.local/templates/base.css">
+<style>
+  .panel { position: absolute; left: 60px; top: 100px; width: 1280px; height: 660px; border-radius: 24px; background: var(--sunglow-10); overflow: hidden; }
+  .panel img { position: absolute; left: 50%; top: 52%; height: 92%; transform: translate(-50%, -50%); filter: drop-shadow(0 24px 30px rgba(11,27,54,.18)); }
+  .attr { min-width: 340px; padding: 26px 32px 26px 28px; }
+  .attr .row { align-items: center; }
+  .attr .badge { margin-top: 12px; }
+</style>
+</head><body>
+<div class="canvas bg-blue">
+  <div class="window" style="left:60px;top:40px;width:1480px;height:820px">
+    <div class="dots"><i></i><i></i><i></i></div>
+    <div class="panel" style="left:100px">
+      <!-- Product cut-out: a transparent PNG made with ImageKit e-bgremove (photo-sourcing.md). -->
+      <img src="photos/product.png">
+    </div>
+  </div>
+
+  <!-- Anchors: place on the product (canvas coordinates) -->
+  <div class="anchor" id="a1" style="left:640px;top:330px"></div>
+  <div class="anchor" id="a2" style="left:880px;top:330px"></div>
+  <div class="anchor" id="a3" style="left:620px;top:620px"></div>
+  <div class="anchor" id="a4" style="left:960px;top:600px"></div>
+
+  <div class="card attr" data-link="#a1" style="left:150px;top:200px">
+    <div class="row"><div class="tile red round"><i data-icon="droplet"></i></div>
+      <div><div class="label">Color</div><div class="value">Tan</div></div></div>
+  </div>
+  <div class="card attr" data-link="#a2" style="left:1110px;top:170px">
+    <div class="row"><div class="tile soft round"><i data-icon="grid-3x3"></i></div>
+      <div><div class="label">Material</div><div class="value">Leather</div></div></div>
+  </div>
+  <div class="card attr" data-link="#a3" style="left:150px;top:560px">
+    <div class="row"><div class="tile soft round"><i data-icon="tag"></i></div>
+      <div><div class="label">Category</div><div class="value">Handbags</div></div></div>
+  </div>
+  <div class="card attr" data-link="#a4" style="left:1080px;top:540px">
+    <div class="row"><div class="tile green round"><i data-icon="barcode"></i></div>
+      <div><div class="label">SKU code</div><div class="value">IK-HB-2041</div></div></div>
+  </div>
+</div>
+<script src="https://skill.local/templates/vendor/lucide-icons.js"></script>
+<script src="https://skill.local/templates/helpers.js"></script>
+</body></html>
