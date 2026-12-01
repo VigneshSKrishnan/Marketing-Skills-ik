@@ -51,6 +51,8 @@ Use competitors' pages **only to find gaps**: what topics readers expect. Never 
 
 ## 5. Gap table
 
+**Read every page you put in the gap table in full** (headings, FAQ, and what it actually says on each topic). Never infer coverage from titles or search snippets. Check the SERP at two or three dates over the last three months as well as today, because the top 10 can change a lot; include pages that ranked consistently.
+
 | Topic or question | Covered by (how many of top 10, PAA, AI Overview) | In our post? | Fits this post? |
 |---|---|---|---|
 
