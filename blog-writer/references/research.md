@@ -83,4 +83,6 @@ Only add a gap if it serves the reader's goal for this keyword. Side topics get 
 
 ## Presenting research
 
-Show tables first (Search Console queries, keyword candidates, SERP summary, gap table), then a short "What this means" list of 3–6 points. Keep conclusions for the plan.
+Use the research template in `templates.md`: evidence check line first, then Search Console, keywords, SERP history, gap table, cannibalisation, ImageKit facts checked, and 3–6 lines on what the data means. End with "Build the outline?" and wait.
+
+Before sending, go through every table row: if any cell rests on a title, snippet, summary or memory instead of a source read in this session, delete it or mark it "not read". No exceptions.

@@ -1,71 +1,84 @@
 # Templates
 
-## Plan
+## Research (gate 1)
+
+Every table uses only sources read in this session. A page that wasn't read shows "not read", never an inferred value.
 
 ```
-# Plan: <post title or topic>
+# Research: <post title or topic>
 
-**Post:** <path or URL> · **Mode:** guide | listicle · **Scale:** light update | section update | rewrite. <one-line reason>
+> **Evidence check:** SERP set = <N> pages (from Ahrefs: <date 1>, <date 2>, <date 3>). Read in full: <X>. Partly read: <Y> (<page: why>). Not read: <Z> (<page: why>). Every table below uses only pages read in full or partly read, and says which.
 
-## Target keyword
-| Keyword | Volume | KD | Intent | Why |
+## Search Console
+<page trend: months, clicks, impressions, avg position>
+
+| Query | Impressions | Position | Page Google shows |
+|---|---|---|---|
+
+## Keywords (Ahrefs, <country>)
+| Keyword | Vol. | Global | KD | Parent topic |
 |---|---|---|---|---|
-<chosen keyword first, then 1–3 alternatives considered>
-Cannibalisation: <other ImageKit posts on these queries, and what to do about them, or "none found">
 
-## Title and meta
-- Title: <…> (<n> chars)
-- Meta title: <…> (<n> chars)
-- Meta description: <…> (<n> chars)
-- Blog-card description: <…>
-- Slug: <keep current | new>
+## SERP history (Ahrefs top 10)
+| Page | Type | Ranked on (date: position) | Read? |
+|---|---|---|---|
+<✓ full | partly (why) | ✗ (why: 403, 503, paywall…)>
 
-## What the data says
-<3–6 points from Search Console and the SERP: what earns impressions, what decayed, what the top results do>
+## Gap table
+| Topic | Covered by (pages read) | Our post today | In new outline? |
+|---|---|---|---|
 
-## Gaps to close
-<gap table rows that fit this post>
+## Cannibalisation
+<other ImageKit posts on the same queries, positions, and what to do; or "none found">
 
-## AEO/GEO
-- Direct answer: <where and what>
-- Questions answered in headings: <list>
-- FAQ: <yes/no and why>
+## ImageKit facts checked
+<fact → doc page>
 
-## Keep / change / cut
-<sections that earn impressions and stay; what changes; what goes>
+## What the data means
+<3–6 lines>
 
-## Sources beyond ImageKit and vendors' own pages
-<each proposed source and what it supports, or "none">
-
-## CTA
-<"Sign up for ImageKit's Agentic DAM" | "Try ImageKit for free">
-
-## Length
-<target word count and reason>
-
-## Open questions
-<numbered; will be asked one at a time>
-
-Approve this plan, or tell me what to change?
+Build the outline?
 ```
 
-## Outline
+## Outline with plan (gate 2)
+
+Headings are the exact text that will appear in the post, in the blog's sentence case, each labelled with its level. They are not placeholders.
 
 ```
 # Outline: <title>
 
-H1: <title>
-Intro: <what it says; where the keyword and answer land>
+## Plan
+- Mode: guide | listicle (<why, from the SERP>)
+- Scale: light update | section-level update | rewrite (<why>)
+- Target keyword: <keyword> (<vol, global, KD, why>)
+- Title: <…> (<n> chars)
+- Meta title: <…> (<n> chars)
+- Meta description: <…> (<n> chars)
+- Slug: <keep | new>
+- FAQ: yes | no (<how many of the pages read have one>)
+- CTA: <"Sign up for ImageKit's Agentic DAM" | "Try ImageKit for free">
+- Sources beyond ImageKit and vendor pages: <each, for approval, or "none">
+- Word count: <target and why>
 
-H2 <heading> [new | changed | kept]
-  <one line on what it says>
-  H3 <heading> [new | changed | kept]
+## Headings
+H1: <exact title>
+Intro (no heading): <what it says; where the answer and keyword land>
+
+H2: <exact heading> [new | changed | kept]
+  Covers: <one or two lines>. ImageKit claims: <doc page, or "none">
+  H3: <exact heading> [new | changed | kept]
+    Covers: <one line>
 ...
-H2 Final thoughts / Conclusion: <heading> [new | changed | kept]
-  <wrap-up angle; ImageKit case; CTA>
+H2: <exact conclusion heading> [new | changed | kept]
+  Covers: <wrap-up; ImageKit case; CTA>
 
-Removed: <sections cut and why>
-Locked tool list (listicles): <tool: inclusion reason, source page>
+## Removed
+<section: why>
+
+## Locked tool list (listicles only)
+<tool: inclusion reason, pricing page read>
+
+Approve the outline? And should I write the full draft, or one section at a time?
 ```
 
 ## Draft file (`drafts/<slug>.md`)
@@ -114,7 +127,7 @@ Target keyword: <keyword>
 ## Handover
 
 ```
-**Draft:** <path> (<word count> words, target <n>)
+**Draft:** <path>, sent in the chat (<word count> words, target <n>). Not pushed anywhere.
 **Final check:** <verdict and the open items, separating expected-later items from real issues>
 **Self-review fixes:** <list>
 **Doubts to verify:** <list>

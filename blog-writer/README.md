@@ -2,15 +2,15 @@
 
 A Claude Code skill that writes or refreshes **one** ImageKit blog post (DAM and media topics) as a Markdown draft that is ready for SEO and AI search (GEO). It follows the rules collected from editor feedback on five DAM post refreshes.
 
-It works in stages, and waits for the editor's approval between them:
+It works in three stages, and waits for the editor's explicit yes between them:
 
 | Stage | What happens |
 |---|---|
-| Research | Pulls Search Console history, Ahrefs keyword data, the live search results (People Also Ask, AI Overview) and the ImageKit facts the post needs, and checks whether other ImageKit posts compete for the same keyword. Presents the data. |
-| Plan | Proposes the mode (guide or listicle), how much to change, target keyword, title and meta, gaps to close, AEO/GEO changes, whether to include an FAQ, sources, CTA and word count. **Approval gate.** |
-| Outline | Lists every heading, marked new, changed or kept. For listicles, also the locked tool list. **Approval gate.** |
-| Draft | Writes `drafts/<slug>.md` (front matter + body, plain Markdown), plus `drafts/<slug>.notes.md` for sources, doubts and publishing notes. Full draft or one section at a time, whichever the editor picks. |
-| Handover | Self-review checklist, then runs **blog-final-check** on the draft, then reports. |
+| 1. Research | Starts with an evidence check line. Pulls Search Console history and Ahrefs keyword data; takes the top 10 from Ahrefs for today and two earlier dates in the last 3 months and **reads every one of those pages in full**; checks ImageKit docs and cannibalisation. Shows the SERP history table and the gap table, built only from pages read. Ends with "Build the outline?" |
+| 2. Outline with plan | Mode, scale, keyword, title and meta with character counts, FAQ decision, CTA, word count, then **every heading as it will appear, labelled H1/H2/H3**, tagged new/changed/kept, with what each covers. Ends with "Approve the outline? Full draft or one section at a time?" |
+| 3. Draft | Writes `drafts/<slug>.md` (front matter + body, plain Markdown) and `drafts/<slug>.notes.md`, and **sends the .md file in the chat** after every change with the exact edits quoted. Then the self-review checklist and **blog-final-check**. |
+
+**Hard rules** (in `SKILL.md`): no assumptions anywhere; no table cell without a source read in the session; titles, snippets and memory are never sources; nothing is pushed to any repo until the editor says so.
 
 It never edits `src/content/blog/`, commits, pushes or publishes.
 
@@ -60,4 +60,5 @@ The command is **`/blog-writer:blog-writer`**, for example:
 | Draft format | Plain Markdown; no new Markdoc tags; conversion listed in the notes |
 | ImageKit limits | Neutral availability notes only where accuracy needs them; never framed as a weakness; none in the conclusion pitch |
 | CTA | "Sign up for ImageKit's Agentic DAM" for DAM topics, "Try ImageKit for free" otherwise |
-| Review pace | Asked after the outline; full draft if no preference |
+| Review pace | Asked with the outline; full draft if no preference |
+| Sharing | Research and outline in the chat; the draft as a .md file in the chat; nothing pushed until the editor says so |

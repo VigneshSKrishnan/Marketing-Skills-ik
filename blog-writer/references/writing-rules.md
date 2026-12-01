@@ -102,7 +102,8 @@ Go through the whole draft and check each line:
 
 - [ ] Opening answers the main question; exact keyword in the first 100 words and the first H2
 - [ ] Title, meta title, meta description, blog-card description follow the SEO rules
-- [ ] Every number, price and feature claim has a source; every ImageKit claim matches the docs
+- [ ] Every number, price and feature claim has a source read in this session (no titles, snippets or memory); every ImageKit claim matches the docs
+- [ ] Every heading matches the approved outline exactly
 - [ ] No unapproved third-party source; no competitor blog used as a source; no competitor links
 - [ ] No hype, "the only", unprovable or absolute claims; general advice is hedged
 - [ ] No choppy runs of short sentences; no two sections or items open the same way
