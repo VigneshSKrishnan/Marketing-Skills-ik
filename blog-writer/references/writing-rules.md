@@ -30,6 +30,7 @@ These apply to guides and listicles alike. The mode files add to them.
    - *Avoid:* "Implementation time decides how soon the DAM pays off. The roadmap decides whether it still fits in two years."
    - *Prefer:* "Implementation time determines how soon the DAM starts paying off, while the product roadmap tells you whether it will still fit your needs a few years from now."
    - *Avoid:* "Drive's strengths are real."
+   - **No short, abrupt paragraph openers.** Don't start a paragraph with a fragment-like statement such as "Share links work for one-off handovers." Merge it into the next sentence with a connector ("While a share link suits a one-off handover, clients who…"). Before handover, check every paragraph whose first sentence is under about 9 words.
 4. **Vary the rhythm.** Vary sentence length and how sections and items open. Don't repeat a formula (general statement → "but" → list lead-in) under every heading, and never open two list items or tool sections the same way.
 5. **Say exactly what you mean.** "Feedback on creative work between designers, marketers, and approvers", not "feedback".
 6. **Use concrete, recognisable examples,** and where it helps, one running example through the post that shows how each option plays out.
@@ -54,9 +55,18 @@ These apply to guides and listicles alike. The mode files add to them.
 4. **One connected piece.** Each section picks up where the last ended, with a transition line where needed.
 5. **Headings are concrete, descriptive and match their content.** The first line under a heading answers it. No one-word, vague or jargon headings, and no long, wordy ones.
    - *Avoid:* "Hidden costs and total cost of ownership". *Prefer:* "Hidden costs of DAM software beyond the subscription price".
-   - *Avoid:* "Final thoughts: test the DAM on your own assets before you buy". *Prefer:* "Final thoughts: try before you buy".
+   - Headings say what the reader will do or learn: name the method or action, not a vague goal. *Avoid:* "How to keep each client's assets separate". *Prefer:* "How to separate client assets with folders, permissions and collections".
+   - **No "Final thoughts" headings.** The conclusion gets a heading that makes a point ("One agentic DAM for every client account") or simply "Conclusion".
 6. **Explain a concept before any section that relies on it.**
-7. **Numbered lists** for steps, questions, signs, reasons, red flags and capabilities. State the count in the heading ("15 questions to ask in a DAM demo"). Bold title on one line, explanation on the next. Bullets for pros, cons, limits and other scannable items.
+7. **Numbered lists** for steps, questions, signs, reasons, red flags and capabilities. State the count in the heading ("15 questions to ask in a DAM demo"). Bullets for pros, cons, limits and other short scannable items.
+   - **Use a list whenever the content is a list.** If a paragraph walks through qualities, steps, levels, options or criteria ("It does four things…", "A useful portal has a few qualities…"), turn it into a numbered list (or bullets for short unordered items).
+   - **Title and explanation on separate lines.** In a numbered list with a bold title or question, the title sits on its own line and the explanation is its own paragraph below, with a blank line between, so it renders separately:
+
+     ```
+     1. **How are guests and external users priced?**
+
+        Agencies work with large numbers of client users and freelancers. Check whether…
+     ```
 8. **Every list gets an intro sentence or paragraph.** No list starts straight after a heading.
 9. **Lists are substantial:** specific, actionable items, each with a clear explanation. No thin one-liners.
 10. **Prose for explanation.** A table can summarise a section but can't be the whole section. Tables only where they help a decision (cost bands, plan or price comparisons), with only useful columns (no "Vendor A / Vendor B" placeholders), and every cost band has an actual number or range. Don't remove an existing table unless the editor asks.
@@ -85,11 +95,12 @@ These apply to guides and listicles alike. The mode files add to them.
 1. **The body serves the reader's goal, not the product.** Educational sections are vendor-neutral and useful to anyone doing the task (mode files say where ImageKit sits).
 2. **Describe ImageKit only in the words of `positioning.md`:** a media lifecycle platform with an Agentic DAM, creative automation, and image and video APIs. Never describe it as only an image CDN, only image optimisation or only a DAM. Keep figures (customer counts) as they appear there.
 3. **Never put ImageKit in a negative light** ("limited AI on Free"). Lead with strengths. Where the reader needs it to be accurate, state availability neutrally ("available as a paid add-on", "on Enterprise plans").
-4. **Don't list every component** (for example each MCP server) unless the reader needs it.
-5. **The conclusion makes the case for ImageKit:** what sets it apart for this reader, the agentic approach, value for money and core features, briefly. No plan limits, no prices (except a listicle's own pricing line), no feature list, no pricing table.
-6. **The conclusion ends with the CTA** agreed in the plan, linked to the sign-up page.
-7. **DAM topic angle** where it fits: how AI agents, MCP and AI assistants (Claude, Cursor, Copilot) change the workflow; how creative operations is changing; governance and permissions; Content Credentials (C2PA) where AI-generated visuals come up, noted as a paid add-on.
-8. **Embeds go where they're relevant,** such as the DAM Agent demo under an AI agents section, or a demo video at the end of the conclusion with a one-line lead-in.
+4. **Mention ImageKit inside the flow, never as a tacked-on example.** Never write "As an example, ImageKit…", "In ImageKit, this is done with…", or a standalone ImageKit paragraph that closes every section; readers see it as an artificial insertion. Connect ImageKit to the practice the paragraph just explained ("ImageKit works exactly this way, cascading…", "ImageKit's public links work this way, and…") and vary where and how it appears. Before handover, search the draft for "As an example", "In ImageKit" and section-ending ImageKit paragraphs.
+5. **Don't list every component** (for example each MCP server) unless the reader needs it.
+6. **The conclusion makes the case for ImageKit:** what sets it apart for this reader, the agentic approach, value for money and core features, briefly. No plan limits, no prices (except a listicle's own pricing line), no feature list, no pricing table.
+7. **The conclusion ends with the CTA** agreed in the plan, linked to the sign-up page.
+8. **DAM topic angle** where it fits: how AI agents, MCP and AI assistants (Claude, Cursor, Copilot) change the workflow; how creative operations is changing; governance and permissions; Content Credentials (C2PA) where AI-generated visuals come up, noted as a paid add-on.
+9. **Embeds go where they're relevant,** such as the DAM Agent demo under an AI agents section, or a demo video at the end of the conclusion with a one-line lead-in.
 
 ## 6. Links and images
 
@@ -117,4 +128,10 @@ Go through the whole draft and check each line:
 - [ ] ImageKit described in positioning wording, never negatively; mentions follow the mode rules
 - [ ] Conclusion makes the case and ends with the agreed CTA; the only link is the CTA (plus approved links)
 - [ ] No Markdoc tags added; no image placeholders; no notes in the draft file
+- [ ] No "As an example, ImageKit…" / "In ImageKit, this is…" lines; ImageKit mentions vary and sit inside the flow
+- [ ] No short, abrupt paragraph openers (check every first sentence under ~9 words)
+- [ ] Content that is a list is formatted as a list; bold titles and questions sit on their own line with the explanation below
+- [ ] No vague headings; no "Final thoughts" heading
 - [ ] Word count against target
+
+**Editor feedback applies to the whole draft.** When the editor flags a pattern once, find and fix every instance in the draft, not only the one quoted, and report how many you changed.
