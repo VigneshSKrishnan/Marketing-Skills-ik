@@ -19,6 +19,11 @@
       "name": "blog-image-maker",
       "source": "./blog-image-maker",
       "description": "Creates on-brand in-article images for an ImageKit blog post and uploads them to the media library"
+    },
+    {
+      "name": "blog-refresh-agent",
+      "source": "./blog-refresh-agent",
+      "description": "Agent that runs a full blog post refresh end to end with blog-writer, blog-image-maker and blog-final-check, stopping at every approval gate"
     }
   ]
 }

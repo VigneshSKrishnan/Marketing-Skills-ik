@@ -1,0 +1,5 @@
+{
+  "name": "blog-refresh-agent",
+  "description": "An agent that runs a full ImageKit blog post refresh end to end with the blog-writer, blog-image-maker and blog-final-check skills, stopping at every approval gate.",
+  "author": { "name": "ImageKit Marketing" }
+}
