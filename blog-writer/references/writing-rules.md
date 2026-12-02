@@ -59,7 +59,7 @@ These apply to guides and listicles alike. The mode files add to them.
    - **No "Final thoughts" headings.** The conclusion gets a heading that makes a point ("One agentic DAM for every client account") or simply "Conclusion".
 6. **Explain a concept before any section that relies on it.**
 7. **Numbered lists** for steps, questions, signs, reasons, red flags and capabilities. State the count in the heading ("15 questions to ask in a DAM demo"). Bullets for pros, cons, limits and other short scannable items.
-   - **Use a list whenever the content is a list.** If a paragraph walks through qualities, steps, levels, options or criteria ("It does four things…", "A useful portal has a few qualities…"), turn it into a numbered list (or bullets for short unordered items).
+   - **Use a list only where readers need to scan or compare.** Steps, levels, criteria and checklists that readers will come back to suit a list; explanations that flow from one point to the next read better as prose. Don't put lists in back-to-back sections: if two neighbouring sections both lean on lists, keep the one that helps scanning most and write the other as prose. A short list can be plain bullets with no bold titles.
    - **Title and explanation on separate lines.** In a numbered list with a bold title or question, the title sits on its own line and the explanation is its own paragraph below, with a blank line between, so it renders separately:
 
      ```
@@ -130,7 +130,7 @@ Go through the whole draft and check each line:
 - [ ] No Markdoc tags added; no image placeholders; no notes in the draft file
 - [ ] No "As an example, ImageKit…" / "In ImageKit, this is…" lines; ImageKit mentions vary and sit inside the flow
 - [ ] No short, abrupt paragraph openers (check every first sentence under ~9 words)
-- [ ] Content that is a list is formatted as a list; bold titles and questions sit on their own line with the explanation below
+- [ ] Lists only where readers scan or compare, never in back-to-back sections; bold titles and questions sit on their own line with the explanation below
 - [ ] No vague headings; no "Final thoughts" heading
 - [ ] Word count against target
 
