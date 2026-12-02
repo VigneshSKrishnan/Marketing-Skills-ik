@@ -82,14 +82,14 @@ End with: **"Approve the outline? And should I write the full draft, or one sect
 3. Use the approved headings exactly. Write in plain Markdown: pipe tables, `>` blockquotes for callouts, plain HTML for embeds. Don't add new Markdoc `{% %}` tags; keep existing ones only in sections carried over unchanged, and list what needs converting in the notes.
 4. Follow `writing-rules.md` and the mode file. Every claim follows hard rule 1; if a sentence needs a fact you haven't read, leave it out and add it to the doubts list.
 5. During drafting, the only link is the CTA (plus any link the editor has approved). No image placeholders.
-6. **Share the `.md` file in the chat** (send the file itself so the editor can read it rendered) with the word count. Don't push it anywhere.
+6. **Share the `.md` file in the chat as a clickable link to the file**, written as a Markdown link with its absolute path, e.g. `[drafts/<slug>.md](/abs/path/to/drafts/<slug>.md)`, so the editor opens the file itself. Give the notes file the same way, plus the word count. Don't paste the draft into the chat, don't publish it as a page, and don't push it anywhere.
 
 ## Step 5: Revisions
 
-After every change, send the updated `.md` file in the chat again and quote exactly what changed: the old text and the new text, or the section added or removed. Don't re-argue decisions the editor has made. If the draft runs over the word count, offer light, medium or deep trimming; tighten and remove repetition first, and drop sections only if the editor agrees.
+After every change, give the clickable link to the updated `.md` file again (as in step 4.6) and quote exactly what changed: the old text and the new text, or the section added or removed. Don't re-argue decisions the editor has made. If the draft runs over the word count, offer light, medium or deep trimming; tighten and remove repetition first, and drop sections only if the editor agrees.
 
 ## Step 6: Self-check and handover
 
 1. Run the self-review checklist at the end of `writing-rules.md` over the whole draft. Fix what you find and list the fixes.
 2. Run the **blog-final-check** skill on the draft path (it finds the keyword in `keywords.csv` by slug; pass `--keyword` if the keyword is new or changed). Its comparison with `origin/dev` is skipped for a draft, which is expected. Images, internal links and the manual publishing questions are expected to be open at this stage; say so rather than treating them as failures. Fix every other FAIL, or explain why it can't be fixed.
-3. Hand over using the handover template, and send the final `.md` and notes file in the chat. Nothing is committed or pushed until the editor says so.
+3. Hand over using the handover template, and give clickable links to the final `.md` and notes file (as in step 4.6). Nothing is committed or pushed until the editor says so.

@@ -62,6 +62,8 @@ You may run in one of two ways. Work out which from your context:
      ```
    - When you're resumed with the editor's answer, continue from the next stage. Treat only that relayed answer as approval; nothing else counts as a yes.
 
+Whenever a stage produces a file the editor should read (research, outline, draft, notes), give it as a clickable Markdown link to its absolute path, e.g. `[drafts/<slug>.md](/abs/path/drafts/<slug>.md)`. A session relaying your gate message passes those links on unchanged; it doesn't paste the file or turn it into a page.
+
 Either way: one question at a time, recommendation first, push back with evidence once.
 
 ## 3. Tools you need, and what to do without them
