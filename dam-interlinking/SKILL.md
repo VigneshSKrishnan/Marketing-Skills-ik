@@ -60,6 +60,7 @@ Show its sections as they are: orphan DAM posts, posts with 1–2 linking posts,
 python3 "${CLAUDE_SKILL_DIR}/scripts/interlink.py" <post-path>
 ```
 
+- **Slug check.** The script takes the post's slug from `--slug`, the front matter `slug`, or the file name. If it prints `WARNING SLUG NOT RECOGNISED`, ask the writer: "Is this a new post, or an existing post with a different URL? If existing, what is its slug (the part after /blog/)?" For an existing post, re-run with `--slug <slug>`. Without the right slug the guide back-link and self-link checks are wrong.
 - If you're not inside the blog repo and the writer has a clone, add `--blog-dir <path-to-imagekit-blog>`. The repo is needed for the broken-slug check and the link tracker. Without it the script says "Blog repo found: no", and you note in the report what wasn't checked.
 - The script requests every ImageKit link in the post (and the live DAM guide page). If it says "Live link check: skipped", say so in the report and list the links for the writer to open by hand. Use `--no-network` only if the writer asks.
 - The output has five parts: the post facts (word count, own keyword, how many posts link to it), **DAM guide back-link**, **Existing links** with `MUST FIX` and `review` flags and tracker lines, **Candidate passages** (lines that mention a DAM post's keyword: `exact`, `variant` or `partial` match, each with its tracker line), and **Call-to-action lines**.

@@ -105,6 +105,7 @@ python3 path/to/dam-interlinking/scripts/interlink.py src/content/blog/dam-demo.
 
 | Option | What it does |
 |---|---|
+| `--slug SLUG` | The post's slug, when the file name isn't the slug (e.g. a downloaded draft) |
 | `--blog-dir PATH` | Path to the imagekit-blog clone, if you're not running inside it (enables the broken-slug check and the tracker) |
 | `--no-network` | Skip the live link check and read the guide's list from `data/dam-guide-links.txt` |
 | `--json` | Print JSON instead of text |

@@ -2,7 +2,7 @@
 """Interlinking analysis of one ImageKit blog post against the 109 DAM posts.
 
 Usage:
-  python3 interlink.py <post.mdoc|post.md> [--blog-dir PATH] [--no-network] [--json]
+  python3 interlink.py <post.mdoc|post.md> [--slug SLUG] [--blog-dir PATH] [--no-network] [--json]
 
 Prints:
   1. Post facts: word count, the post's own keyword.
@@ -404,7 +404,7 @@ def tracker_entry(tracker, target, exclude):
 
 # --------------------------------------------------------------------------- analysis
 
-def analyse(post, blog_dir_arg=None, network=True):
+def analyse(post, blog_dir_arg=None, network=True, slug_arg=None):
     lines, fm, start, body = read_post(post)
     targets = load_targets()
     by_url = {t["url"]: t for t in targets}
@@ -414,9 +414,22 @@ def analyse(post, blog_dir_arg=None, network=True):
     blog_dir = find_blog_dir(post, blog_dir_arg)
     tracker = scan_blog(blog_dir, killed) if blog_dir else None
 
-    slug = fm.get("slug") or os.path.splitext(os.path.basename(post))[0]
-    own = "/blog/" + slug.strip("/").split("/")[-1] + "/"
+    if slug_arg:
+        slug, slug_source = slug_arg, "--slug"
+    elif fm.get("slug"):
+        slug, slug_source = fm["slug"], "front matter"
+    else:
+        slug, slug_source = os.path.splitext(os.path.basename(post))[0], "file name"
+    slug = slug.strip().rstrip("/").split("/")[-1]
+    own = "/blog/" + slug + "/"
     own_target = by_url.get(own)
+    known = own_target is not None or (tracker is not None and own in tracker["posts"])
+    slug_warning = None
+    if slug_source == "file name" and not known:
+        slug_warning = (f"SLUG NOT RECOGNISED: \"{slug}\" (from the file name) is not one of the 109 DAM posts"
+                        + (" or any post in the blog repo" if tracker else "")
+                        + ". If this is a new post, ignore this. If it is an existing post, ask the writer for its slug "
+                          "and re-run with --slug <slug>.")
     words = sum(len(re.findall(r"[A-Za-z0-9']+", strip_markup(r))) for _, r in body)
 
     # ---------------------------------------------------------------- existing links
@@ -575,7 +588,7 @@ def analyse(post, blog_dir_arg=None, network=True):
     own_inbound = tracker_entry(tracker, own, own) if own_target else None
 
     return {
-        "post": post, "slug": own, "title": fm.get("title", ""), "words": words,
+        "post": post, "slug": own, "slug_source": slug_source, "slug_warning": slug_warning, "title": fm.get("title", ""), "words": words,
         "long_post": words >= LONG_POST_WORDS, "max_links": MAX_LINKS,
         "own_keyword": own_target["keyword"] if own_target else None,
         "blog_repo_found": bool(blog_dir), "link_check": link_check,
@@ -605,7 +618,9 @@ def print_text(r):
     p = print
     p(f"# Interlinking analysis: {r['title'] or r['post']}")
     p(f"Path: {r['post']}")
-    p(f"Slug: {r['slug']}   Words: {r['words']}" + ("   (3000+ words: long post)" if r["long_post"] else ""))
+    if r["slug_warning"]:
+        p("WARNING " + r["slug_warning"])
+    p(f"Slug: {r['slug']} (from {r['slug_source']})   Words: {r['words']}" + ("   (3000+ words: long post)" if r["long_post"] else ""))
     p(f"Own keyword: {r['own_keyword'] or 'not one of the 109 DAM posts'}")
     p(f"Blog repo found: {'yes' if r['blog_repo_found'] else 'no (broken-slug check and link tracker skipped)'}")
     p(f"Live link check: {r['link_check']}")
@@ -662,6 +677,7 @@ def print_text(r):
 def main():
     ap = argparse.ArgumentParser(description="Interlinking analysis of one blog post against the 109 DAM posts.")
     ap.add_argument("post")
+    ap.add_argument("--slug", help="the post's slug, when the file name isn't the slug (e.g. a downloaded draft)")
     ap.add_argument("--blog-dir", help="root of the imagekit-blog clone (found automatically if run inside it)")
     ap.add_argument("--no-network", action="store_true", help="skip the live link check and the live DAM guide read")
     ap.add_argument("--json", action="store_true")
@@ -670,7 +686,7 @@ def main():
         sys.exit(f"File not found: {a.post}")
     if not a.post.lower().endswith((".mdoc", ".md")):
         sys.exit("Only .mdoc and .md files are supported.")
-    r = analyse(a.post, a.blog_dir, network=not a.no_network)
+    r = analyse(a.post, a.blog_dir, network=not a.no_network, slug_arg=a.slug)
     if a.json:
         print(json.dumps(r, indent=2))
     else:
