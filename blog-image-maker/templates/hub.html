@@ -1,0 +1,87 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<!-- LAYOUT: Hub. A simplified ImageKit DAM window in the centre, 4-6 feature cards around it,
+     each linked to the window with an Azure connector.
+     Reference: DAM_features.png, DAM benefits.png, Delivery_DAM_Guide.png (style-guide.md).
+     Edit: card titles/descriptions/icons, the asset grid photos and names, the tag row.
+     Keep: positions on the grid, card sizes, 3 cards per side (remove symmetrically if fewer). -->
+<link rel="stylesheet" href="https://skill.local/templates/base.css">
+<style>
+  .feat { width: 360px; }
+  .feat h3 { font-size: 27px; }
+  .feat p { font-size: 21px; }
+</style>
+</head><body>
+<div class="canvas bg-wash">
+  <div class="dotgrid" style="left:600px;top:60px"></div>
+  <div class="dotgrid" style="left:1040px;top:790px"></div>
+
+  <!-- Central product UI -->
+  <div class="app" id="app" style="left:420px;top:150px;width:760px;height:600px">
+    <!-- Asset grid: 8 product photos (cut-outs or plain-background shots). Fewer is fine; keep 4 per row. -->
+    <div class="brand">imagekit.io</div>
+    <div class="top">
+      <div class="search"><i data-icon="search"></i>Search assets…</div>
+      <div class="btn"><i data-icon="plus"></i>New Asset</div>
+    </div>
+    <div class="side">
+      <div><i data-icon="house"></i>Home</div>
+      <div class="active"><i data-icon="image"></i>Assets</div>
+      <div><i data-icon="folder"></i>Collections</div>
+      <div><i data-icon="tag"></i>Tags</div>
+      <div><i data-icon="chart-column"></i>Analytics</div>
+    </div>
+    <div class="main">
+      <h4>Assets</h4>
+      <div class="grid">
+        <div class="asset"><img src="photos/p1.jpg"><div class="ok"><i data-icon="check" data-stroke="3"></i></div><span>handbag-tan.jpg</span></div>
+        <div class="asset"><img src="photos/p2.jpg"><div class="ok"><i data-icon="check" data-stroke="3"></i></div><span>sneaker-white.jpg</span></div>
+        <div class="asset"><img src="photos/p3.jpg"><span>sunglasses.jpg</span></div>
+        <div class="asset"><img src="photos/p4.jpg"><span>lookbook.jpg</span></div>
+        <div class="asset"><img src="photos/p5.jpg"><span>watch-steel.jpg</span></div>
+        <div class="asset"><img src="photos/p6.jpg"><div class="ok"><i data-icon="check" data-stroke="3"></i></div><span>perfume.jpg</span></div>
+        <div class="asset"><img src="photos/p7.jpg"><span>armchair.jpg</span></div>
+        <div class="asset"><img src="photos/p8.jpg"><span>ring-gold.jpg</span></div>
+      </div>
+      <div class="tagrow">Tags <b>handbags</b><b>leather</b><b>summer-26</b></div>
+    </div>
+  </div>
+
+  <!-- Anchors on the window edge (left side x=420, right side x=1180) -->
+  <div class="anchor" id="a1" style="left:420px;top:260px"></div>
+  <div class="anchor" id="a2" style="left:420px;top:450px"></div>
+  <div class="anchor" id="a3" style="left:420px;top:640px"></div>
+  <div class="anchor" id="a4" style="left:1180px;top:260px"></div>
+  <div class="anchor" id="a5" style="left:1180px;top:450px"></div>
+  <div class="anchor" id="a6" style="left:1180px;top:640px"></div>
+
+  <!-- Left cards -->
+  <div class="card feat" data-link="#a1" style="left:40px;top:130px">
+    <div class="row"><div class="tile"><i data-icon="search"></i></div>
+      <div><h3>1. Smart search</h3><p>Find any asset in seconds</p></div></div>
+  </div>
+  <div class="card feat" data-link="#a2" style="left:40px;top:370px">
+    <div class="row"><div class="tile lavender"><i data-icon="sparkles"></i></div>
+      <div><h3>2. AI tagging</h3><p>Auto-tag and organize assets</p></div></div>
+  </div>
+  <div class="card feat" data-link="#a3" style="left:40px;top:610px">
+    <div class="row"><div class="tile green"><i data-icon="circle-check"></i></div>
+      <div><h3>3. Approvals</h3><p>Review and approve with ease</p></div></div>
+  </div>
+  <!-- Right cards -->
+  <div class="card feat" data-link="#a4" style="left:1200px;top:130px">
+    <div class="row"><div class="tile"><i data-icon="layers"></i></div>
+      <div><h3>4. Versions</h3><p>Track changes, restore anytime</p></div></div>
+  </div>
+  <div class="card feat" data-link="#a5" style="left:1200px;top:370px">
+    <div class="row"><div class="tile"><i data-icon="puzzle"></i></div>
+      <div><h3>5. Integrations</h3><p>Connect your favorite tools</p></div></div>
+  </div>
+  <div class="card feat" data-link="#a6" style="left:1200px;top:610px">
+    <div class="row"><div class="tile"><i data-icon="globe"></i></div>
+      <div><h3>6. CDN delivery</h3><p>Deliver assets fast, globally</p></div></div>
+  </div>
+</div>
+<script src="https://skill.local/templates/vendor/lucide-icons.js"></script>
+<script src="https://skill.local/templates/helpers.js"></script>
+</body></html>

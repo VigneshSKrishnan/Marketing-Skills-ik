@@ -1,0 +1,74 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<!-- LAYOUT: Roadmap. Ordered steps (4-8) on a winding road: row 1 left to right, a curve on the
+     right, row 2 right to left. Each step = number bubble + icon circle + 2-line label.
+     Reference: DAM implementation.png (style-guide.md).
+     Edit: the title (optional, delete .title if the caption is enough), step labels and icons.
+     For 4 steps: delete row 2 and the return curve (set ROWS = 1 below). For 5-7: delete the
+     last steps; the road adapts to the number of .step elements. -->
+<link rel="stylesheet" href="https://skill.local/templates/base.css">
+<style>
+  .step h3 { font-size: 25px; }
+</style>
+</head><body>
+<div class="canvas bg-offwhite">
+  <div class="title">Image optimization <em>workflow</em></div>
+
+  <div class="step"><div class="num">01</div><div class="circle"><i data-icon="clipboard-list"></i></div><h3>Audit current<br>images</h3></div>
+  <div class="step"><div class="num">02</div><div class="circle"><i data-icon="file-image"></i></div><h3>Pick modern<br>formats</h3></div>
+  <div class="step"><div class="num">03</div><div class="circle"><i data-icon="scaling"></i></div><h3>Resize for<br>each device</h3></div>
+  <div class="step"><div class="num">04</div><div class="circle"><i data-icon="gauge"></i></div><h3>Set quality<br>levels</h3></div>
+  <div class="step"><div class="num">05</div><div class="circle"><i data-icon="loader"></i></div><h3>Lazy-load<br>below the fold</h3></div>
+  <div class="step"><div class="num">06</div><div class="circle"><i data-icon="globe"></i></div><h3>Serve from<br>a CDN</h3></div>
+  <div class="step"><div class="num">07</div><div class="circle"><i data-icon="chart-line"></i></div><h3>Measure<br>Core Web Vitals</h3></div>
+  <div class="step"><div class="num">08</div><div class="circle"><i data-icon="refresh-cw"></i></div><h3>Automate<br>and repeat</h3></div>
+</div>
+<script>
+  // Lay out steps and draw the road. Colours run Azure -> purple -> pink (row 1),
+  // orange -> yellow -> green -> blue (row 2), echoing the reference.
+  (function () {
+    const canvas = document.querySelector('.canvas');
+    const steps = [...canvas.querySelectorAll('.step')];
+    const hasTitle = !!canvas.querySelector('.title');
+    const ROWS = steps.length > 4 ? 2 : 1;
+    const perRow = Math.ceil(steps.length / ROWS);
+    const H = canvas.offsetHeight;
+    const rowY = ROWS === 1 ? [hasTitle ? 560 : 500] : [hasTitle ? 390 : 300, hasTitle ? 730 : 680];
+    const xs = (n) => Array.from({ length: n }, (_, i) => 200 + i * (1200 / Math.max(1, n - 1)));
+    const COLORS = ['#0450D5', '#3B5BDB', '#7048E8', '#D6336C', '#F76707', '#F59F00', '#2FB344', '#1C7ED6'];
+    const pts = [];
+    steps.forEach((s, i) => {
+      const row = Math.floor(i / perRow), k = i % perRow;
+      let x = xs(perRow)[k]; if (row === 1) x = xs(perRow)[perRow - 1 - k];
+      const y = rowY[row];
+      s.style.left = (x - 130) + 'px'; s.style.top = (y - 52 - 74) + 'px';
+      const c = COLORS[Math.round(i * (COLORS.length - 1) / Math.max(1, steps.length - 1))];
+      s.querySelector('.num').style.background = c;
+      s.querySelector('.circle').style.color = c;
+      pts.push([x, y, c]);
+    });
+    // road path
+    const NS = 'http://www.w3.org/2000/svg';
+    const svg = document.createElementNS(NS, 'svg'); svg.setAttribute('class', 'connectors'); svg.style.zIndex = 0;
+    let defs = '<defs><linearGradient id="g1" gradientUnits="userSpaceOnUse" x1="80" x2="1520" y1="0" y2="0">';
+    COLORS.slice(0, 4).forEach((c, i) => defs += `<stop offset="${i / 3}" stop-color="${c}"/>`);
+    defs += '</linearGradient><linearGradient id="g2" gradientUnits="userSpaceOnUse" x1="1520" x2="80" y1="0" y2="0">';
+    COLORS.slice(4).forEach((c, i) => defs += `<stop offset="${i / 3}" stop-color="${c}"/>`);
+    defs += '</linearGradient></defs>';
+    svg.innerHTML = defs;
+    const wave = (y, x0, x1) => { let d = '', n = 8, w = (x1 - x0) / n; for (let i = 0; i < n; i++) { const xa = x0 + i * w; d += ` Q${xa + w / 2},${y + (i % 2 ? 22 : -22)} ${xa + w},${y}`; } return d; };
+    const y1 = rowY[0];
+    let d1 = `M60,${y1 + 10}` + wave(y1, 60, 1460);
+    if (ROWS === 2) d1 += ` C1600,${y1} 1600,${rowY[1]} 1460,${rowY[1]}`;
+    const road = (d, stroke) => {
+      const bg = document.createElementNS(NS, 'path'); bg.setAttribute('d', d); bg.setAttribute('fill', 'none'); bg.setAttribute('stroke', '#E9EEF6'); bg.setAttribute('stroke-width', '34'); bg.setAttribute('stroke-linecap', 'round'); svg.appendChild(bg);
+      const p = document.createElementNS(NS, 'path'); p.setAttribute('d', d); p.setAttribute('fill', 'none'); p.setAttribute('stroke', stroke); p.setAttribute('stroke-width', '8'); p.setAttribute('stroke-linecap', 'round'); svg.appendChild(p);
+    };
+    road(d1, 'url(#g1)');
+    if (ROWS === 2) { const y2 = rowY[1]; let d2 = `M1460,${y2}`; const n = 8, w = 1400 / n; for (let i = 0; i < n; i++) { const xa = 1460 - i * w; d2 += ` Q${xa - w / 2},${y2 + (i % 2 ? 22 : -22)} ${xa - w},${y2}`; } road(d2, 'url(#g2)'); }
+    canvas.insertBefore(svg, canvas.firstChild);
+  })();
+</script>
+<script src="https://skill.local/templates/vendor/lucide-icons.js"></script>
+<script src="https://skill.local/templates/helpers.js"></script>
+</body></html>

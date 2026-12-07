@@ -11,6 +11,16 @@
       "description": "Pre-publish check of one ImageKit blog post against the refresh checklist"
     },
     {
+      "name": "blog-writer",
+      "source": "./blog-writer",
+      "description": "Research, plan and write or refresh one ImageKit blog post as an SEO/GEO-ready Markdown draft, with approval gates"
+    },
+    {
+      "name": "blog-image-maker",
+      "source": "./blog-image-maker",
+      "description": "Creates on-brand in-article images for an ImageKit blog post and uploads them to the media library"
+    },
+    {
       "name": "dam-interlinking",
       "source": "./dam-interlinking",
       "description": "Audit existing links and suggest the top 5 internal links to the 109 DAM posts"
