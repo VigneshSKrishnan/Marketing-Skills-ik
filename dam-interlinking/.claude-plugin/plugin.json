@@ -1,5 +1,7 @@
 {
   "name": "dam-interlinking",
-  "description": "Audits the links in one ImageKit blog post and suggests the top 5 internal links to the 109 DAM posts, with anchors built on each post's target keyword. Applies only the changes the writer approves.",
-  "author": { "name": "ImageKit Marketing" }
+  "description": "Audits the links in one ImageKit blog post (removes broken links and internal utm parameters, enforces the DAM guide back-link) and picks the best 5 internal links to the 109 DAM posts, guided by a blog-wide link tracker. Applies only the changes the writer approves.",
+  "author": {
+    "name": "ImageKit Marketing"
+  }
 }
